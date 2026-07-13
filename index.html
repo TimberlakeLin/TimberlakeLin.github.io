@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tim Lin — Forward Deployed Engineer</title>
+  <meta name="description" content="Tim Lin (Lin Song Ze) — Forward Deployed Engineer at Gamuda Technologies. Takes stakeholder problems from discovery interview to shipped AI-built prototype." />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Tim Lin — Forward Deployed Engineer" />
+  <meta property="og:description" content="Takes stakeholder problems from discovery interview to shipped AI-built prototype. Based in Kuala Lumpur, Malaysia." />
+  <meta property="og:image" content="assets/img/profile.jpg" />
+  <meta name="twitter:card" content="summary" />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23121314'/%3E%3Ctext x='16' y='21.5' font-family='-apple-system,Segoe UI,sans-serif' font-size='13' font-weight='700' fill='%236fae9e' text-anchor='middle'%3ETL%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" data-reveal>
+    <nav class="nav" aria-label="Primary">
+      <a class="nav__brand" href="#top">Tim Lin</a>
+      <ul class="nav__links">
+        <li><a href="#work">Work</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section id="top" class="hero">
+      <div class="hero__inner">
+        <div class="hero__photo" data-reveal>
+          <img
+            src="assets/img/profile.jpg"
+            alt="Portrait of Tim Lin"
+            class="hero__photo-img"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+          />
+          <div class="placeholder placeholder--avatar" role="img" aria-label="Profile photo placeholder">
+            <span>TL</span>
+          </div>
+        </div>
+
+        <div class="hero__content" data-reveal>
+          <p class="hero__eyebrow">Kuala Lumpur, Malaysia</p>
+          <h1 class="hero__name">Tim Lin <span class="hero__name-sub">· Lin Song Ze</span></h1>
+          <p class="hero__title">Forward Deployed Engineer @ Gamuda Technologies</p>
+          <p class="hero__pitch">
+            Takes stakeholder problems from discovery interview to shipped AI-built prototype.
+          </p>
+          <div class="hero__cta">
+            <a href="#projects" class="btn btn--primary">View Work</a>
+            <a href="assets/pdf/LinSongZe-Resume.pdf" class="btn btn--ghost" download>Download Resume</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW I WORK -->
+    <section id="work" class="section how-i-work">
+      <div class="section__header" data-reveal>
+        <h2 class="section__title">How I work</h2>
+        <p class="section__subtitle">Five habits, backed by receipts — not a list of buzzwords.</p>
+      </div>
+
+      <div class="competency-list">
+        <article class="competency" data-reveal>
+          <div class="competency__index">01</div>
+          <div class="competency__body">
+            <h3 class="competency__title">User discovery &amp; empathy</h3>
+            <p class="competency__desc">
+              Discovery interviews and rapid usability tests with low-fidelity placeholder sites, so only
+              validated designs advance.
+            </p>
+          </div>
+        </article>
+
+        <article class="competency" data-reveal>
+          <div class="competency__index">02</div>
+          <div class="competency__body">
+            <h3 class="competency__title">AI resourcefulness &amp; agility</h3>
+            <p class="competency__desc">
+              Built a Jira-polling automation that dispatches tickets to AI coding agents — and documents
+              agent failure modes instead of hiding them.
+            </p>
+          </div>
+        </article>
+
+        <article class="competency" data-reveal>
+          <div class="competency__index">03</div>
+          <div class="competency__body">
+            <h3 class="competency__title">Scalability &amp; architectural literacy</h3>
+            <p class="competency__desc">
+              Cross-machine infrastructure — symlink/junction memory sync, idempotent bootstrap — built to
+              survive machine changes, not just to work once.
+            </p>
+          </div>
+        </article>
+
+        <article class="competency" data-reveal>
+          <div class="competency__index">04</div>
+          <div class="competency__body">
+            <h3 class="competency__title">Commercial awareness</h3>
+            <p class="competency__desc">
+              Quantifies wins and writes case-study-grade documentation, so internal tools can prove their
+              value externally.
+            </p>
+          </div>
+        </article>
+
+        <article class="competency" data-reveal>
+          <div class="competency__index">05</div>
+          <div class="competency__body">
+            <h3 class="competency__title">Execution bias</h3>
+            <p class="competency__desc">
+              Shipped the team's MVP at Gamuda AI Academy while competing teams were still in the design
+              phase — 1st Runner-Up of 7 teams.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section projects">
+      <div class="section__header" data-reveal>
+        <h2 class="section__title">Projects</h2>
+        <p class="section__subtitle">What I've actually built, adapted, and shipped.</p>
+      </div>
+
+      <div class="project-grid">
+
+        <!-- FLAGSHIP: 2nd-Brain with carousel -->
+        <article class="project-card project-card--flagship" data-reveal>
+          <div class="carousel" data-carousel aria-roledescription="carousel" aria-label="2nd-Brain project screenshots">
+            <div class="carousel__track" data-carousel-track>
+              <div class="carousel__slide is-active" data-carousel-slide role="group" aria-roledescription="slide" aria-label="Slide 1 of 4">
+                <div class="placeholder placeholder--slide">
+                  <span class="placeholder__label">Thread board at boot</span>
+                </div>
+              </div>
+              <div class="carousel__slide" data-carousel-slide role="group" aria-roledescription="slide" aria-label="Slide 2 of 4">
+                <div class="placeholder placeholder--slide">
+                  <span class="placeholder__label">Agent pipeline in action</span>
+                </div>
+              </div>
+              <div class="carousel__slide" data-carousel-slide role="group" aria-roledescription="slide" aria-label="Slide 3 of 4">
+                <div class="placeholder placeholder--slide">
+                  <span class="placeholder__label">Memory architecture</span>
+                </div>
+              </div>
+              <div class="carousel__slide" data-carousel-slide role="group" aria-roledescription="slide" aria-label="Slide 4 of 4">
+                <div class="placeholder placeholder--slide">
+                  <span class="placeholder__label">Session wrapup → NotebookLM</span>
+                </div>
+              </div>
+            </div>
+
+            <button class="carousel__arrow carousel__arrow--prev" type="button" data-carousel-prev aria-label="Previous slide">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path d="M15 18l-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <button class="carousel__arrow carousel__arrow--next" type="button" data-carousel-next aria-label="Next slide">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+
+            <div class="carousel__dots" data-carousel-dots role="group" aria-label="Slide navigation">
+              <button class="carousel__dot is-active" type="button" data-carousel-dot="0" aria-label="Go to slide 1" aria-current="true"></button>
+              <button class="carousel__dot" type="button" data-carousel-dot="1" aria-label="Go to slide 2"></button>
+              <button class="carousel__dot" type="button" data-carousel-dot="2" aria-label="Go to slide 3"></button>
+              <button class="carousel__dot" type="button" data-carousel-dot="3" aria-label="Go to slide 4"></button>
+            </div>
+          </div>
+
+          <div class="project-card__body">
+            <p class="project-card__tag">Flagship — self-built, ongoing</p>
+            <h3 class="project-card__title">2nd-Brain — personal AI ops stack</h3>
+            <p class="project-card__desc">
+              A Claude Code–powered notes, memory, and agent-orchestration stack: persistent memory synced
+              across machines (git + symlinks on Mac / junctions on Windows), a long-term memory layer pushed
+              to NotebookLM at session end, and an idempotent bootstrap script that reproduces the whole
+              stack on a fresh machine. Built as a product, not a notes folder — skills are features, memory
+              is state, Claude is the interface.
+            </p>
+            <ul class="project-card__stats">
+              <li><strong>28</strong> reusable skills</li>
+              <li><strong>7</strong> custom commands</li>
+              <li><strong>13</strong> persistent memory files</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Gamuda Technologies -->
+        <article class="project-card" data-reveal>
+          <div class="project-card__media project-card__media--text">
+            <div class="placeholder placeholder--internal">
+              <span class="placeholder__label">Internal — no screenshots</span>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <p class="project-card__tag">Conception → launch, inside an established enterprise stack</p>
+            <h3 class="project-card__title">Gamuda Technologies — product &amp; platform work</h3>
+            <p class="project-card__desc">
+              Built a Jira-polling automation that dispatches tickets to AI coding agents, shipped Playwright
+              E2E test coverage, authored documentation and specs for a multi-tenant form-builder platform,
+              and ran rapid usability tests with low-fidelity placeholder sites. Turned that Playwright
+              coverage into a reusable demo pattern — on-screen narration and acceptance-criteria
+              checklists that make an E2E test double as a stakeholder-ready product demo — applied across
+              15 feature branches. Discovery-first by default: baseline metrics get captured before building,
+              so value is measurable after.
+            </p>
+          </div>
+        </article>
+
+        <!-- AI Food Planner -->
+        <article class="project-card" data-reveal>
+          <div class="project-card__media">
+            <img
+              src="assets/img/food-planner.jpg"
+              alt="AI Food Planner screenshot"
+              class="project-card__img"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="placeholder placeholder--card">
+              <span class="placeholder__label">Screenshot coming</span>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <p class="project-card__tag">Gamuda AI Academy — 1st Runner-Up of 7 teams</p>
+            <h3 class="project-card__title">AI Food Planner</h3>
+            <p class="project-card__desc">
+              Shipped the team's MVP with an AI-first workflow while other teams were still in the design
+              phase, and brought AI-sourced user-impact research into the scope debates.
+            </p>
+          </div>
+        </article>
+
+        <!-- Career-Ops -->
+        <article class="project-card" data-reveal>
+          <div class="project-card__media">
+            <img
+              src="assets/img/career-ops.jpg"
+              alt="Career-Ops dashboard screenshot"
+              class="project-card__img"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="placeholder placeholder--card">
+              <span class="placeholder__label">Screenshot coming</span>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <p class="project-card__tag">Adapted &amp; operated — not built from scratch</p>
+            <h3 class="project-card__title">Career-Ops — AI job-search pipeline</h3>
+            <p class="project-card__desc">
+              Adapted from santifer's open-source job-search system and made it mine: closed the MY/SEA
+              market-scanner gap and built custom archetypes for my own search. The scanner swept 29 MY/SEA
+              companies, surfacing 6,830 postings filtered down to 106 product-track roles. Also built a
+              Pre-Apply CV Gate that rehearses every CV claim against 5 interview-probe tests and strips
+              anything indefensible — its first run caught 5 inflated claims.
+            </p>
+            <a class="project-card__link" href="https://santifer.io" target="_blank" rel="noopener noreferrer">
+              Upstream system credit — santifer's career-ops ↗
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section skills">
+      <div class="section__header" data-reveal>
+        <h2 class="section__title">Skills</h2>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-group" data-reveal>
+          <h3 class="skill-group__title">Product</h3>
+          <ul class="skill-group__list">
+            <li>User research</li>
+            <li>Product discovery</li>
+            <li>UX auditing</li>
+            <li>Low-fidelity prototyping (Figma)</li>
+          </ul>
+        </div>
+
+        <div class="skill-group" data-reveal>
+          <h3 class="skill-group__title">AI &amp; Tools</h3>
+          <ul class="skill-group__list">
+            <li>Claude Code (daily)</li>
+            <li>Jira</li>
+            <li>Playwright</li>
+            <li>NotebookLM</li>
+            <li>Python</li>
+          </ul>
+        </div>
+
+        <div class="skill-group" data-reveal>
+          <h3 class="skill-group__title">Languages</h3>
+          <ul class="skill-group__list">
+            <li>English — fluent</li>
+            <li>Malay — conversational</li>
+            <li>Mandarin — conversational</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section experience">
+      <div class="section__header" data-reveal>
+        <h2 class="section__title">Experience</h2>
+      </div>
+
+      <ol class="timeline">
+        <li class="timeline__item" data-reveal>
+          <div class="timeline__meta">
+            <span class="timeline__dates">2025 — Present</span>
+          </div>
+          <div class="timeline__body">
+            <h3 class="timeline__role">Software Engineer → Forward Deployed Engineer</h3>
+            <p class="timeline__org">Gamuda Technologies</p>
+          </div>
+        </li>
+
+        <li class="timeline__item" data-reveal>
+          <div class="timeline__meta">
+            <span class="timeline__dates">2024</span>
+          </div>
+          <div class="timeline__body">
+            <h3 class="timeline__role">Key Account Manager</h3>
+            <p class="timeline__org">iStoreiSend</p>
+          </div>
+        </li>
+
+        <li class="timeline__item" data-reveal>
+          <div class="timeline__meta">
+            <span class="timeline__dates">2021</span>
+          </div>
+          <div class="timeline__body">
+            <h3 class="timeline__role">Engineering Intern — Machine Vision</h3>
+            <p class="timeline__org">ControlEz</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+  </main>
+
+  <!-- CONTACT / FOOTER -->
+  <footer id="contact" class="site-footer" data-reveal>
+    <div class="footer__inner">
+      <p class="footer__name">Tim Lin · Lin Song Ze</p>
+      <ul class="footer__links">
+        <li><a href="mailto:timberlakelin66@gmail.com">timberlakelin66@gmail.com</a></li>
+        <li><a href="https://linkedin.com/in/timberlake-lin" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+      </ul>
+      <p class="footer__note">Kuala Lumpur, Malaysia</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
