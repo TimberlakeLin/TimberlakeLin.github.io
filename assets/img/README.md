@@ -7,7 +7,7 @@ Drop real files in here using these exact names — the site is already wired to
 | `profile.jpg` | Hero portrait | Square, at least 400×400px (displayed as a 148×148 circle) |
 | `2nd-brain-1.jpg` … `2nd-brain-4.jpg` (optional, see note) | 2nd-Brain carousel slides | 1200×750px (16:10) each |
 | `food-planner.jpg` | AI Food Planner project card | 1200×750px (16:10) |
-| `career-ops.jpg` | Career-Ops project card | 1200×750px (16:10) |
+| `skills-library.jpg` | Skills library project card | 1200×750px (16:10) |
 
 ## Note on the 2nd-Brain carousel
 

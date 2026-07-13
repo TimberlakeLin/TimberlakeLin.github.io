@@ -381,6 +381,15 @@ p {
   max-width: 68ch;
 }
 
+.competency__receipt {
+  margin-top: 0.6rem;
+  padding-left: 0.9rem;
+  border-left: 2px solid var(--accent-dim);
+  color: var(--text);
+  font-size: 0.92rem;
+  max-width: 68ch;
+}
+
 /* ==========================================================================
    Projects
    ========================================================================== */
