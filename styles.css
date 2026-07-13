@@ -559,6 +559,13 @@ p {
   pointer-events: none;
 }
 
+.carousel__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
 .carousel__slide.is-active {
   opacity: 1;
   transform: translateX(0);
